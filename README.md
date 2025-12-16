@@ -33,5 +33,5 @@ The dataset includes structured records used to analyze trends, patterns, and ke
 This project reflects real-world data analytics work using Excel, 
 a core tool used by analysts for reporting, dashboards, and business insights.
 
-🔗 LinkedIn: [Your LinkedIn URL Here]
-💻 GitHub: [Your GitHub Profile URL Here]
+🔗 LinkedIn: https://www.linkedin.com/in/pratik-data-analytics/
+
